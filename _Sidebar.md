@@ -2,14 +2,6 @@
 
 **機能説明**
 
-<details>
-<summary>便利機能</summary> 
-
+* [[音楽再生]]<br>
 * [[AIチャット]]<br>
 
-</details>
-
-<details>
-<summary>ネタ機能</summary>
-
-</details>
