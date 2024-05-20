@@ -5,7 +5,8 @@ twitter上のツイートのquote作成できます。
 
 # 使い方
 `/make_tweet_a_quote <url>`<br>
-<url>:ツイートのURL
+url:ツイートのURL
 
 # 見本
+
 ![](images/quote.png)
