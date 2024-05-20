@@ -8,3 +8,4 @@ twitter上のツイートのquote作成できます。
 <url>:ツイートのURL
 
 # 見本
+![](images/quote.png)
