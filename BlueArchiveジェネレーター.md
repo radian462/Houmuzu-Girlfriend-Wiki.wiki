@@ -3,7 +3,7 @@ BlueArchive風のロゴを作れます。
 
 # 使い方
 `/make_tweet_a_quote <string1> <string2>`<br>
-string1:前半の文
+string1:前半の文<br>
 string2:後半の文
 
 # 見本
