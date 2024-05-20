@@ -8,5 +8,4 @@ twitter上のツイートのquote作成できます。
 url:ツイートのURL
 
 # 見本
-
-![Twitter返せイーロン](images/quote.png)
+![quote](https://github.com/radian462/Houmuzu-Girlfriend-Wiki/assets/102207047/e61a1f7e-1fd1-4efd-be1b-0e9644e42d05)
