@@ -2,3 +2,7 @@
 twitter上のツイートのquote作成できます。
 >[!Note]
 >鍵垢には使用できません。
+
+# 使い方
+`/make_tweet_a_quote <url>`
+url:ツイートのURL
