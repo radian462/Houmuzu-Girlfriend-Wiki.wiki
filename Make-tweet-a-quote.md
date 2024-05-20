@@ -4,5 +4,7 @@ twitter上のツイートのquote作成できます。
 >鍵垢には使用できません。
 
 # 使い方
-`/make_tweet_a_quote <url>`
-url:ツイートのURL
+`/make_tweet_a_quote <url>`<br>
+<url>:ツイートのURL
+
+# 見本
