@@ -9,4 +9,4 @@ url:ツイートのURL
 
 # 見本
 
-![](images/quote.png)
+![Twitter返せイーロン](https://github.com/radian462/Houmuzu-Girlfriend-Wiki/images/quote.png)
